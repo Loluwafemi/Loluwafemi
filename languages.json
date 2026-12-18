@@ -1,15 +1,15 @@
 [
   {
     "stack": "Python",
-    "percentage": 93.05
+    "percentage": 92.43
   },
   {
     "stack": "TypeScript",
-    "percentage": 3.17
+    "percentage": 3.81
   },
   {
     "stack": "Svelte",
-    "percentage": 1.15
+    "percentage": 1.14
   },
   {
     "stack": "C++",
@@ -29,7 +29,7 @@
   },
   {
     "stack": "CSS",
-    "percentage": 0.18
+    "percentage": 0.19
   },
   {
     "stack": "Cython",
