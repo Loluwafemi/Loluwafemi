@@ -1,23 +1,23 @@
 [
   {
     "stack": "Python",
-    "percentage": 92.43
+    "percentage": 91.72
   },
   {
     "stack": "TypeScript",
-    "percentage": 3.81
+    "percentage": 4.48
   },
   {
     "stack": "Svelte",
-    "percentage": 1.14
+    "percentage": 1.13
   },
   {
     "stack": "C++",
-    "percentage": 0.9
+    "percentage": 0.89
   },
   {
     "stack": "JavaScript",
-    "percentage": 0.52
+    "percentage": 0.51
   },
   {
     "stack": "C",
@@ -25,7 +25,7 @@
   },
   {
     "stack": "HTML",
-    "percentage": 0.25
+    "percentage": 0.24
   },
   {
     "stack": "CSS",
@@ -37,11 +37,15 @@
   },
   {
     "stack": "Dart",
-    "percentage": 0.16
+    "percentage": 0.15
   },
   {
     "stack": "PowerShell",
     "percentage": 0.09
+  },
+  {
+    "stack": "Shell",
+    "percentage": 0.06
   },
   {
     "stack": "Kotlin",
@@ -52,19 +56,15 @@
     "percentage": 0.03
   },
   {
+    "stack": "Dockerfile",
+    "percentage": 0.01
+  },
+  {
     "stack": "Assembly",
     "percentage": 0.01
   },
   {
-    "stack": "Shell",
-    "percentage": 0.01
-  },
-  {
     "stack": "Batchfile",
-    "percentage": 0.01
-  },
-  {
-    "stack": "Dockerfile",
     "percentage": 0.01
   },
   {
